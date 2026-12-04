@@ -62,24 +62,28 @@
   ],
   "attachments": [
     {
-      "id": "1451103879948402779",
-      "name": "BU011_stream_box_yeeter.litematic",
+      "id": "1578224695633780826",
+      "name": "BU011_BU011_stream_box_yeeter.litematic",
       "contentType": "unknown",
-      "url": "https://cdn.discordapp.com/attachments/1451103879298285712/1451103879948402779/stream_box_yeeter.litematic?ex=6944f54d&is=6943a3cd&hm=0c0a27f510c7f0576bc03a1b800858a8149809f462dfce54c47eeb29cb8d92db&",
-      "description": "",
-      "canDownload": true,
-      "path": "attachments/BU011_stream_box_yeeter.litematic",
-      "litematic": {
-        "size": "7x3x5",
-        "version": "1.21.4"
+      "url": "https://cdn.discordapp.com/attachments/1451103879298285712/1578224695633780826/BU011_stream_box_yeeter.litematic?ex=6b136bc9&is=6b121a49&hm=ef0e6bf72012e90bc23ea8f1bba14e74366e1cd22dafd379f2fd2d428192fd31&",
+      "timestamp": 1796348489533,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "239078039831445504",
+        "username": "andrews54757",
+        "displayName": "Andrews54757",
+        "iconURL": "https://cdn.discordapp.com/avatars/239078039831445504/3cabc63679bd9d8d74073833458570b3.webp"
       },
       "source": "MessageAttachment",
-      "author": {
-        "type": "unknown",
-        "username": "Unknown"
-      },
-      "timestamp": 1766040525000,
-      "hash": "52ddb58929290f19c6cfdd6c7c56dbb8dff48303c61c5298507bce4e59f83e95"
+      "description": "",
+      "size": 729,
+      "canDownload": true,
+      "hash": "bfddcf6bfa88c7d45c816f845637427ef3f7f80adb124ddc433819d31f90441c",
+      "path": "attachments/BU011_BU011_stream_box_yeeter.litematic",
+      "litematic": {
+        "size": "7x4x5",
+        "version": "26.3"
+      }
     }
   ],
   "records": {
@@ -102,10 +106,10 @@
       "1451110252006080552"
     ],
     "threadURL": "https://discord.com/channels/1375556143186837695/1451110249741160511",
-    "uploadMessageId": "1451110247518175255",
+    "uploadMessageId": "1578224832208830504",
     "thumbnailURL": "https://cdn.discordapp.com/attachments/1451110249741160511/1451110249917452360/image.png?ex=69b267bb&is=69b1163b&hm=ea16578ec2b6a8e98d6f84fd6659aac5c89b5f295eba4278649a9e24e8794b7c&"
   },
   "archivedAt": 1766042043205,
-  "updatedAt": 1780807670567,
+  "updatedAt": 1796348520827,
   "num_comments": 0
 }

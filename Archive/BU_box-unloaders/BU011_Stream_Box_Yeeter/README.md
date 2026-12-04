@@ -20,4 +20,4 @@ A waterstream device that instantly destroys shulker boxes fed into it by using 
 Put box items in the waterstream
 
 ## Resources
-- [BU011_stream_box_yeeter.litematic](attachments/BU011_stream_box_yeeter.litematic): MC 1.21.4, Size 7x3x5 blocks
+- [BU011_BU011_stream_box_yeeter.litematic](attachments/BU011_BU011_stream_box_yeeter.litematic): MC 26.3, Size 7x4x5 blocks
