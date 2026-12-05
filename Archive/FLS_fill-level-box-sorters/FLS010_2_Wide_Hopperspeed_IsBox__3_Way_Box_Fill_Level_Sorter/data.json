@@ -1,0 +1,130 @@
+{
+  "id": "1572608149121277952",
+  "name": "2 Wide Hopperspeed IsBox + 3 Way Box Fill Level Sorter",
+  "code": "FLS010",
+  "reservedCodes": [
+    "FLS010"
+  ],
+  "pastPostThreadIds": [
+    "1578741999660437526"
+  ],
+  "authors": [
+    {
+      "type": "discord-in-guild",
+      "id": "1340403224431296522",
+      "username": "gufen.java",
+      "displayName": "Gufen",
+      "iconURL": "https://cdn.discordapp.com/avatars/1340403224431296522/0702fe022ad96fa245fad41e34ab56fc.webp"
+    },
+    {
+      "type": "discord-in-guild",
+      "id": "1353414636208259193",
+      "username": "ichika522",
+      "displayName": "ichika",
+      "iconURL": "https://cdn.discordapp.com/avatars/1353414636208259193/45ceb3735ef3b06863306a8d76840926.webp"
+    }
+  ],
+  "endorsers": [
+    {
+      "type": "discord-in-guild",
+      "id": "239078039831445504",
+      "username": "andrews54757",
+      "displayName": "Andrews54757",
+      "iconURL": "https://cdn.discordapp.com/avatars/239078039831445504/3cabc63679bd9d8d74073833458570b3.webp"
+    }
+  ],
+  "tags": [
+    {
+      "id": "1482973433015828591",
+      "name": "isBox"
+    },
+    {
+      "id": "1386918793535684660",
+      "name": "3 Way Sorter"
+    }
+  ],
+  "images": [
+    {
+      "id": "1573764248100671638",
+      "name": "area_render_62_.png",
+      "url": "https://cdn.discordapp.com/attachments/1572608149121277952/1573764248100671638/area_render_62_.png?ex=6b0331ab&is=6b01e02b&hm=0d340ea3682b3115b33be512c4da300fe1e888fc1fc552e6df9f5ba6f839d556&",
+      "timestamp": 1795285034742,
+      "author": {
+        "type": "discord-external",
+        "id": "1340403224431296522",
+        "username": "gufen.java",
+        "iconURL": "https://cdn.discordapp.com/avatars/1340403224431296522/0702fe022ad96fa245fad41e34ab56fc.webp"
+      },
+      "source": "DirectUpload",
+      "description": "",
+      "contentType": "image/png",
+      "canDownload": true,
+      "width": 656,
+      "height": 844,
+      "size": 74680,
+      "path": "images/area_render_62_.png",
+      "hash": "08671abaebe14b770cd1661df7507efbf639d38e1fca278b121aeb5da39ef710",
+      "processedUrl": "https://cdn.discordapp.com/attachments/1572608149121277952/1573764255897878608/1573764248100671638-area_render_62_.png?ex=6b0331ad&is=6b01e02d&hm=16f12f53d48af5bc64081d80eaf7b3749b940a15f9f89277bde65c07dea62672&"
+    }
+  ],
+  "attachments": [
+    {
+      "id": "1573764665446498345",
+      "name": "FLS010_2x5x6byGufen_ichika.litematic",
+      "url": "https://cdn.discordapp.com/attachments/1572608149121277952/1573764665446498345/2x5x6byGufen_ichika.litematic?ex=6b03320f&is=6b01e08f&hm=a6f10dd6b2abd0d3b55f091a9de72aee1032e2ae983f87683f9231a7036bc1a8&",
+      "timestamp": 1795285134525,
+      "author": {
+        "type": "discord-external",
+        "id": "1340403224431296522",
+        "username": "gufen.java",
+        "iconURL": "https://cdn.discordapp.com/avatars/1340403224431296522/0702fe022ad96fa245fad41e34ab56fc.webp"
+      },
+      "source": "DirectUpload",
+      "description": "",
+      "contentType": "unknown",
+      "canDownload": true,
+      "hash": "21b328b8cf93f9dbece0c25c9ef432b3ac361dd98735710e92bf4f2ab5bf5dc4",
+      "path": "attachments/FLS010_2x5x6byGufen_ichika.litematic",
+      "size": 1029,
+      "litematic": {
+        "size": "5x6x2",
+        "version": "1.21"
+      }
+    }
+  ],
+  "records": {
+    "description": "A smaller device that separates loose items and boxes, and sorts the boxes into 3 groups: empty, partially filled, and full boxes. Useful for processing items from inputs to storage systems.",
+    "features": [
+      "Hopperspeed",
+      "Tiny footprint, only 2 wide"
+    ],
+    "considerations": [
+      "Buffers 3 empty boxes in empty box output"
+    ]
+  },
+  "styles": {},
+  "references": [
+    {
+      "type": "dictionaryTerm",
+      "term": "Hopper speed",
+      "id": "1454937395693879409",
+      "url": "https://discord.com/channels/1375556143186837695/1454937395693879409/1454937397304365294",
+      "matches": [
+        "Hopperspeed"
+      ]
+    }
+  ],
+  "author_references": [],
+  "post": {
+    "threadId": "1578741999660437526",
+    "forumId": "1375559651579527208",
+    "continuingMessageIds": [
+      "1578742014097236059"
+    ],
+    "threadURL": "https://discord.com/channels/1375556143186837695/1578741999660437526",
+    "uploadMessageId": "1578741996376559797"
+  },
+  "archivedAt": 1796471821482,
+  "updatedAt": 1796471821482,
+  "num_comments": 0
+}

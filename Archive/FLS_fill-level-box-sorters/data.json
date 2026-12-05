@@ -4,7 +4,7 @@
   "code": "FLS",
   "category": "Box Sorting",
   "description": "Devices that sort boxes by fill level",
-  "currentCodeId": 9,
+  "currentCodeId": 10,
   "entries": [
     {
       "id": "1386898690844786738",
@@ -35,6 +35,11 @@
       "id": "1402525206710452346",
       "code": "FLS009",
       "path": "FLS009_Slimeless_Hopperspeed_IsBox__3_Way_Box_Fill_Level_Sorter"
+    },
+    {
+      "id": "1572608149121277952",
+      "code": "FLS010",
+      "path": "FLS010_2_Wide_Hopperspeed_IsBox__3_Way_Box_Fill_Level_Sorter"
     }
   ]
 }
