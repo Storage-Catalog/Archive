@@ -11,10 +11,10 @@
   "authors": [
     {
       "type": "discord-in-guild",
-      "id": "239078039831445504",
-      "username": "andrews54757",
-      "displayName": "Andrews54757",
-      "iconURL": "https://cdn.discordapp.com/avatars/239078039831445504/3cabc63679bd9d8d74073833458570b3.webp"
+      "id": "551464150925180928",
+      "username": "_javierrubik33",
+      "displayName": "javierrubik33",
+      "iconURL": "https://cdn.discordapp.com/avatars/551464150925180928/6348ffe8aa6bb90856447c503288827b.webp"
     },
     {
       "type": "discord-in-guild",
@@ -25,10 +25,10 @@
     },
     {
       "type": "discord-in-guild",
-      "id": "551464150925180928",
-      "username": "_javierrubik33",
-      "displayName": "javierrubik33",
-      "iconURL": "https://cdn.discordapp.com/avatars/551464150925180928/6348ffe8aa6bb90856447c503288827b.webp"
+      "id": "239078039831445504",
+      "username": "andrews54757",
+      "displayName": "Andrews54757",
+      "iconURL": "https://cdn.discordapp.com/avatars/239078039831445504/3cabc63679bd9d8d74073833458570b3.webp"
     }
   ],
   "endorsers": [
@@ -193,6 +193,6 @@
     "uploadMessageId": "1571940987888992291"
   },
   "archivedAt": 1794174397650,
-  "updatedAt": 1794850335086,
+  "updatedAt": 1796515094470,
   "num_comments": 0
 }

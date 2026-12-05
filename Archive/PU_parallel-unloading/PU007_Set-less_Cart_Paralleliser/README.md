@@ -1,7 +1,7 @@
 # Set-less Cart Paralleliser
 <img alt="image.png" src="images/image.png?raw=1" height="300px">
 
-**Authors:** *Andrews54757, TisUnfortunate, javierrubik33*
+**Authors:** *javierrubik33, TisUnfortunate, Andrews54757*
 
 **Endorsed by:** *TPS Nighthunter*
 
