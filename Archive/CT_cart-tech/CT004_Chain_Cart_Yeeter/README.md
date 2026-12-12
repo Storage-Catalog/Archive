@@ -13,6 +13,8 @@ This cart yeeter uses a chain to align the cart. This design is compatible with 
 ## Features
 - Uses a chain to align the cart
 - Carpet enables compatibility with experimental cart changes
+## Notes
+The waterstream must be flowing away from the cauldron or the hopper will be able to occasionally pick up content items.
 ## Compatibility
 Compatible with experimental cart changes
 

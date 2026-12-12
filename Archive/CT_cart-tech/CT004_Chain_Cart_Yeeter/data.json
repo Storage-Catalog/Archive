@@ -13,8 +13,8 @@
       "type": "discord-in-guild",
       "id": "319513337941721089",
       "username": "inspectortalon",
-      "displayName": "Inspector Talon",
-      "iconURL": "https://cdn.discordapp.com/avatars/319513337941721089/edec0da88a70e9697b6b43b4a2d740e3.webp"
+      "iconURL": "https://cdn.discordapp.com/avatars/319513337941721089/edec0da88a70e9697b6b43b4a2d740e3.webp",
+      "displayName": "Inspector Talon"
     }
   ],
   "endorsers": [
@@ -54,13 +54,13 @@
       "canDownload": true,
       "width": 417,
       "height": 517,
-      "path": "images/image.png",
       "source": "MessageAttachment",
       "author": {
         "type": "unknown",
-        "username": "andrews54757"
+        "username": "Unknown"
       },
       "timestamp": 1767128736000,
+      "path": "images/image.png",
       "hash": "b31999aec7c374852023696ff9e4f070cc10833befffc0494a3171562ef1ae15"
     }
   ],
@@ -80,10 +80,9 @@
       "source": "MessageAttachment",
       "author": {
         "type": "unknown",
-        "username": "andrews54757"
+        "username": "Unknown"
       },
       "timestamp": 1767128736000,
-      "size": 575,
       "hash": "af371c83e0e854388d289c816dd715efacae55aefbe5a00ea49893c8f250b634"
     }
   ],
@@ -93,6 +92,7 @@
       "Uses a chain to align the cart",
       "Carpet enables compatibility with experimental cart changes"
     ],
+    "notes": "The waterstream must be flowing away from the cauldron or the hopper will be able to occasionally pick up content items.",
     "compatibility": "Compatible with experimental cart changes"
   },
   "styles": {},
@@ -119,6 +119,6 @@
     "thumbnailURL": "https://cdn.discordapp.com/attachments/1455668591310405712/1455668591507542026/image.png?ex=69b28245&is=69b130c5&hm=56df8fd1867f498b2598f1b7ebb9132031449490b1eeb6bab0e66cc95aa64a1e&"
   },
   "archivedAt": 1767128835814,
-  "updatedAt": 1767128835814,
+  "updatedAt": 1797090840014,
   "num_comments": 0
 }
