@@ -40,7 +40,12 @@
       "iconURL": "https://cdn.discordapp.com/avatars/306131701493399554/882bc2e7f07308dfeeafff83363896a1.webp"
     }
   ],
-  "tags": [],
+  "tags": [
+    {
+      "id": "1465487693835141299",
+      "name": "Broken"
+    }
+  ],
   "images": [
     {
       "id": "1569102156508692590",
