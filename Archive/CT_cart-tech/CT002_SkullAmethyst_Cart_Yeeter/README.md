@@ -13,6 +13,8 @@ This cart yeeter uses a skull or amethyst cluster block to align the cart.
 ## Features
 - Small footprint (2x4)
 - Ideal for connecting with piston bolts
+## Notes
+The waterstream must be flowing away from the cauldron or the hopper will be able to occasionally pick up content items. The amethyst variant also can break for some momentums, we recommend using the skull version.
 
 ## Other Images
 <img src="images/area_render_145_.png?raw=1" height="300px">

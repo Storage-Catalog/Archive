@@ -13,8 +13,8 @@
       "type": "discord-in-guild",
       "id": "319513337941721089",
       "username": "inspectortalon",
-      "displayName": "Inspector Talon",
-      "iconURL": "https://cdn.discordapp.com/avatars/319513337941721089/edec0da88a70e9697b6b43b4a2d740e3.webp"
+      "iconURL": "https://cdn.discordapp.com/avatars/319513337941721089/edec0da88a70e9697b6b43b4a2d740e3.webp",
+      "displayName": "Inspector Talon"
     }
   ],
   "endorsers": [
@@ -50,13 +50,13 @@
       "canDownload": true,
       "width": 632,
       "height": 675,
-      "path": "images/area_render_146_.png",
       "source": "MessageAttachment",
       "author": {
         "type": "unknown",
-        "username": "andrews54757"
+        "username": "Unknown"
       },
       "timestamp": 1767125880000,
+      "path": "images/area_render_146_.png",
       "hash": "5ccd9db24b77fed47e083e9d316a3ad2ef3fa32ae89d7b83cc6b7dc75e690b2d"
     },
     {
@@ -68,13 +68,13 @@
       "canDownload": true,
       "width": 632,
       "height": 675,
-      "path": "images/area_render_145_.png",
       "source": "MessageAttachment",
       "author": {
         "type": "unknown",
-        "username": "andrews54757"
+        "username": "Unknown"
       },
       "timestamp": 1767125880000,
+      "path": "images/area_render_145_.png",
       "hash": "4193285f70f0cb2dce9b32c69ac8b9ea81975c08faf27897db2effd797986f55"
     }
   ],
@@ -94,10 +94,9 @@
       "source": "MessageAttachment",
       "author": {
         "type": "unknown",
-        "username": "andrews54757"
+        "username": "Unknown"
       },
       "timestamp": 1767125880000,
-      "size": 630,
       "hash": "c88c6e6e53c7d352eac3cec282f91f2ff64b07939feaa654b267e75a8b73836b"
     },
     {
@@ -113,8 +112,7 @@
         "type": "unknown",
         "username": "Unknown"
       },
-      "timestamp": 1769242389444,
-      "size": 8590,
+      "timestamp": 1769242389363,
       "hash": "81d04c007d0258f1600aa90042261a16e4535f88d0ef901e80fd7eb69aaf639f"
     }
   ],
@@ -123,7 +121,8 @@
     "features": [
       "Small footprint (2x4)",
       "Ideal for connecting with piston bolts"
-    ]
+    ],
+    "notes": "The waterstream must be flowing away from the cauldron or the hopper will be able to occasionally pick up content items. The amethyst variant also can break for some momentums, we recommend using the skull version."
   },
   "styles": {},
   "references": [
@@ -150,6 +149,6 @@
     "thumbnailURL": "https://cdn.discordapp.com/attachments/1455657038184185918/1455657038699823154/area_render_146_.png?ex=69b27782&is=69b12602&hm=7f0b9048f1138e3fd3c7a93766d5d0127f52ddac8272f13ec86b2ce5ccd51f8e&"
   },
   "archivedAt": 1767126080875,
-  "updatedAt": 1767126080875,
+  "updatedAt": 1797090938114,
   "num_comments": 0
 }
