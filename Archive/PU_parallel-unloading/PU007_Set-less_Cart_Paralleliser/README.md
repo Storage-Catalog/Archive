@@ -5,7 +5,7 @@
 
 **Endorsed by:** *TPS Nighthunter*
 
-**Tags:** *Functional*
+**Tags:** **
 
 **Original post:** [View on Discord](https://discord.com/channels/1375556143186837695/1569105915116781739)
 
