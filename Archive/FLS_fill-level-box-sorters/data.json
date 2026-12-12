@@ -27,11 +27,6 @@
       "path": "FLS007_One_Hopper_Box_3_Way_Fill_Level_Sorter"
     },
     {
-      "id": "1402520196123721820",
-      "code": "FLS008",
-      "path": "FLS008_Hopperspeed_IsBox__3_Way_Box_Fill_Level_Sorter"
-    },
-    {
       "id": "1402525206710452346",
       "code": "FLS009",
       "path": "FLS009_Slimeless_Hopperspeed_IsBox__3_Way_Box_Fill_Level_Sorter"
