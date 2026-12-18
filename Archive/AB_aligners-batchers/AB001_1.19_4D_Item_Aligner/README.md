@@ -1,7 +1,7 @@
 # 1.19+ 4D Item Aligner
 <img alt="1.19_4D_Aligner.png" src="images/1.19_4D_Aligner.png?raw=1" height="300px">
 
-**Authors:** *eirikls*
+**Authors:** *eirik*
 
 **Endorsed by:** *Andrews54757*
 

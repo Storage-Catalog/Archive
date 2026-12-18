@@ -1,7 +1,7 @@
 # Callable box loader hall
 <img alt="slice.png" src="images/slice.png?raw=1" height="300px">
 
-**Authors:** *eirikls, PyraLeft*
+**Authors:** *eirik, PyraLeft*
 
 **Endorsed by:** *Andrews54757*
 

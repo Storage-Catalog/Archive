@@ -17,9 +17,10 @@
       "iconURL": "https://cdn.discordapp.com/avatars/719903397171560559/89945dc04af5e623947d1c963951c5c5.webp"
     },
     {
-      "type": "discord-external",
+      "type": "discord-in-guild",
       "id": "691307198193598485",
       "username": "eirikls",
+      "displayName": "eirik",
       "iconURL": "https://cdn.discordapp.com/avatars/691307198193598485/65cd5c418c68176ee916ca496b7fe8d9.webp"
     }
   ],

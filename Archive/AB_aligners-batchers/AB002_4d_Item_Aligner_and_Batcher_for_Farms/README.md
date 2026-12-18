@@ -1,7 +1,7 @@
 # 4d Item Aligner and Batcher for Farms
 <img alt="area_render_19_.png" src="images/area_render_19_.png?raw=1" height="300px">
 
-**Authors:** *eirikls*
+**Authors:** *eirik*
 
 **Endorsed by:** *Andrews54757*
 

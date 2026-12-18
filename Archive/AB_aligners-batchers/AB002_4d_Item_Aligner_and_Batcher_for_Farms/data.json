@@ -12,9 +12,10 @@
   ],
   "authors": [
     {
-      "type": "discord-external",
+      "type": "discord-in-guild",
       "id": "691307198193598485",
       "username": "eirikls",
+      "displayName": "eirik",
       "iconURL": "https://cdn.discordapp.com/avatars/691307198193598485/65cd5c418c68176ee916ca496b7fe8d9.webp"
     }
   ],
