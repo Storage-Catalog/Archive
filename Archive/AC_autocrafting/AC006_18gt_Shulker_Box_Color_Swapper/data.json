@@ -12,10 +12,11 @@
   ],
   "authors": [
     {
-      "type": "discord-external",
+      "type": "discord-in-guild",
       "id": "1423911333883154452",
       "username": "dashie_47",
-      "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/4e57e7d71689a615e5ad9a5695577ec1.webp",
+      "displayName": "dashie",
+      "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/52e53db4485aa842183b9883ccd132f2.webp",
       "reason": "i made it"
     },
     {
