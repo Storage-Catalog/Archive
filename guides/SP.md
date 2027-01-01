@@ -1,5 +1,5 @@
 # Testing guide: peripherals
 
-## Procedures
+Start with the [whole-server testing guide](./server-wide.md).
 
-- **should**: Repeat functional tests in each relevant direction and check that the results remain correct. <!-- g-11aefead-d56 -->
+No additional checks for this category.

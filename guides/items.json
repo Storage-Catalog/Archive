@@ -32,7 +32,7 @@
     "text": "Repeat functional tests in each relevant direction and check that the results remain correct.",
     "strength": "should",
     "scope": {
-      "category": "SP"
+      "guild": true
     },
     "rationale": "The observed testing covered all directions.",
     "evidence": [
@@ -49,6 +49,12 @@
         "at": 1798818644552,
         "by": "239078039831445504",
         "action": "accepted"
+      },
+      {
+        "at": 1798821507712,
+        "by": "agent",
+        "action": "edited",
+        "note": "SP → Whole server at the maintainer’s request. Original approval and evidence retained."
       }
     ]
   },
