@@ -1013,6 +1013,14 @@
       ],
       "summary": "A parallel unloading system, or parallel unloader array, is a device which outputs items such that each item type does not exceed 1x hopperspeed. This speed limit is to prevent items which can be s...",
       "updatedAt": 1780017975779
+    },
+    {
+      "id": "1588597934591582350",
+      "terms": [
+        "WDL"
+      ],
+      "summary": "A world download is a copy of a Minecraft world that can be opened locally.",
+      "updatedAt": 1798821673954
     }
   ]
 }
