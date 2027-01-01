@@ -1,7 +1,7 @@
 # Noisy Categorizer
 <img alt="render.png" src="images/render.png?raw=1" height="300px">
 
-**Authors:** *prostosania3171, (っ◔◡◔)っ ♥ Naijuunitengo ♥*
+**Authors:** *prostosania3171, Naijuunitengo*
 
 **Endorsed by:** *Moonyinspired 🇧🇷*
 
@@ -37,7 +37,7 @@ While the overall principles of operation are similar to [MIS001 Compact Categor
 3. Put either items or boxes into the input to start sorting
 
 ## Acknowledgements:
-- (っ◔◡◔)っ ♥ Naijuunitengo ♥: Made decoration
+- Naijuunitengo: Made decoration
 
 ## Other Images
 <img src="images/slice.png?raw=1" height="300px">
