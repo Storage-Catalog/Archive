@@ -12,13 +12,17 @@
       "o-3ea519130a3ed576d74d09ff",
       "o-c41adc3d4ef792651ee828a7"
     ],
-    "status": "proposed",
-    "expiresAt": 1801236763277,
+    "status": "rejected",
     "history": [
       {
         "at": 1798817563277,
         "by": "agent",
         "action": "proposed"
+      },
+      {
+        "at": 1798820374816,
+        "by": "239078039831445504",
+        "action": "rejected"
       }
     ]
   },
