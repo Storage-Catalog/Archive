@@ -111,5 +111,9 @@
   },
   "archivedAt": 1766042043205,
   "updatedAt": 1796348520827,
-  "num_comments": 0
+  "num_comments": 0,
+  "versionRange": {
+    "min": "1.19",
+    "source": "compatibility"
+  }
 }
