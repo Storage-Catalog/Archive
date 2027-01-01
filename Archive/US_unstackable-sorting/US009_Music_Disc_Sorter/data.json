@@ -129,5 +129,9 @@
   },
   "archivedAt": 1767570427441,
   "updatedAt": 1767570427441,
-  "num_comments": 0
+  "num_comments": 0,
+  "versionRange": {
+    "tested": "1.21.4",
+    "source": "compatibility"
+  }
 }
