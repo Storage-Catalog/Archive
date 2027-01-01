@@ -90,13 +90,17 @@
     "evidence": [
       "o-36a64f79029a1223c054a0ba"
     ],
-    "status": "proposed",
-    "expiresAt": 1801236763277,
+    "status": "rejected",
     "history": [
       {
         "at": 1798817563277,
         "by": "agent",
         "action": "proposed"
+      },
+      {
+        "at": 1798820538515,
+        "by": "239078039831445504",
+        "action": "rejected"
       }
     ]
   },
