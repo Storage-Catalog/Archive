@@ -1,0 +1,113 @@
+[
+  {
+    "id": "g-3526e832-5bc",
+    "kind": "procedure",
+    "text": "When testing specifically for mixed boxes, remove full single-item-type boxes from the input set.",
+    "strength": "consider",
+    "scope": {
+      "category": "TG"
+    },
+    "rationale": "Two published collections identify removable single-item boxes.",
+    "evidence": [
+      "o-3ea519130a3ed576d74d09ff",
+      "o-c41adc3d4ef792651ee828a7"
+    ],
+    "status": "proposed",
+    "expiresAt": 1801236763277,
+    "history": [
+      {
+        "at": 1798817563277,
+        "by": "agent",
+        "action": "proposed"
+      }
+    ]
+  },
+  {
+    "id": "g-11aefead-d56",
+    "kind": "procedure",
+    "text": "Repeat functional tests in each relevant direction and check that the results remain correct.",
+    "strength": "should",
+    "scope": {
+      "category": "SP"
+    },
+    "rationale": "The observed testing covered all directions.",
+    "evidence": [
+      "o-4d4e881a054c9a9162feb76c"
+    ],
+    "status": "proposed",
+    "expiresAt": 1801236763277,
+    "history": [
+      {
+        "at": 1798817563277,
+        "by": "agent",
+        "action": "proposed"
+      }
+    ]
+  },
+  {
+    "id": "g-2360d5ae-61d",
+    "kind": "check",
+    "text": "If an example world or schematic is provided, test the peripheral through the interface wiring shown there.",
+    "strength": "consider",
+    "scope": {
+      "category": "SP"
+    },
+    "rationale": "The observed submission included an example with the interface wired to the brewer.",
+    "evidence": [
+      "o-4d4e881a054c9a9162feb76c"
+    ],
+    "status": "proposed",
+    "expiresAt": 1801236763277,
+    "history": [
+      {
+        "at": 1798817563277,
+        "by": "agent",
+        "action": "proposed"
+      }
+    ]
+  },
+  {
+    "id": "g-4d837e62-17e",
+    "kind": "check",
+    "text": "Measure server tick times at idle and while unloading boxes at a representative rate. Check whether per-box redstone dust activation causes a noticeable performance difference.",
+    "strength": "consider",
+    "scope": {
+      "category": "SSU"
+    },
+    "rationale": "One submission reported no noticeable difference with dust that activates only per box.",
+    "evidence": [
+      "o-36a64f79029a1223c054a0ba"
+    ],
+    "status": "proposed",
+    "expiresAt": 1801236763277,
+    "history": [
+      {
+        "at": 1798817563277,
+        "by": "agent",
+        "action": "proposed"
+      }
+    ]
+  },
+  {
+    "id": "g-ba09bc85-eef",
+    "kind": "pitfall",
+    "text": "Check test sets for renamed items and record how the system handles them, rather than assuming they sort like ordinary items.",
+    "strength": "should",
+    "scope": {
+      "category": "TG"
+    },
+    "rationale": "One published set notes that its renamed items are not sortable.",
+    "evidence": [
+      "o-58890bcf579ed5de4abec408"
+    ],
+    "status": "proposed",
+    "expiresAt": 1801236763277,
+    "history": [
+      {
+        "at": 1798817563277,
+        "by": "agent",
+        "action": "proposed"
+      }
+    ]
+  }
+]

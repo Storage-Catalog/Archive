@@ -1,0 +1,184 @@
+[
+  {
+    "id": "o-1bf9e0a9faca14d535eaf641",
+    "submissionId": "1388624919306305636",
+    "at": 1798817563277,
+    "category": "TG",
+    "text": "Hermitcraft Season 8-10 player's items for testing main storages. Use this item set as a standard testing suite for mixed box processing.",
+    "cites": [
+      {
+        "postCode": "TG001",
+        "section": "description"
+      }
+    ]
+  },
+  {
+    "id": "o-dddd24516e9351a13a04d149",
+    "submissionId": "1388624919306305636",
+    "at": 1798817563277,
+    "category": "TG",
+    "text": "Grouped by player in barrels of shulker boxes, preserving original chest contents",
+    "cites": [
+      {
+        "postCode": "TG001",
+        "section": "features"
+      }
+    ]
+  },
+  {
+    "id": "o-1d575ac00405f08faa5c8118",
+    "submissionId": "1521757629461041223",
+    "at": 1798817563277,
+    "category": "TG",
+    "text": "Leftover item sets collected from real survival projects.",
+    "cites": [
+      {
+        "postCode": "TG006",
+        "section": "description"
+      }
+    ]
+  },
+  {
+    "id": "o-3ea519130a3ed576d74d09ff",
+    "submissionId": "1521757629461041223",
+    "at": 1798817563277,
+    "category": "TG",
+    "text": "There is some full single item type shulker boxes which can easily be removed.",
+    "cites": [
+      {
+        "postCode": "TG006",
+        "section": "notes"
+      }
+    ]
+  },
+  {
+    "id": "o-c41adc3d4ef792651ee828a7",
+    "submissionId": "1467278334319788215",
+    "at": 1798817563277,
+    "category": "TG",
+    "text": "A collection of 12 dc of nether digged blocks. also contains some shulkers full of netherrack which can be removed if you want to throw just mixed boxes",
+    "cites": [
+      {
+        "postCode": "TG005",
+        "section": "description"
+      }
+    ]
+  },
+  {
+    "id": "o-408c0f833c50c2794bb9f1d8",
+    "submissionId": "1467277292471324682",
+    "at": 1798817563277,
+    "category": "TG",
+    "text": "Testing set designed for testing Parallel Unloaders",
+    "cites": [
+      {
+        "postCode": "TG004",
+        "section": "description"
+      }
+    ]
+  },
+  {
+    "id": "o-ac61aa7ba51e0fdf2f93e5ad",
+    "submissionId": "1464690831486357656",
+    "at": 1798817563277,
+    "category": "TG",
+    "text": "These sets use items leftover from projects in Technical Minecraft servers, covering a real use case for storage systems.",
+    "cites": [
+      {
+        "postCode": "TG002",
+        "section": "description"
+      }
+    ]
+  },
+  {
+    "id": "o-58890bcf579ed5de4abec408",
+    "submissionId": "1464690831486357656",
+    "at": 1798817563277,
+    "category": "TG",
+    "text": "Sci Mooshroom set (68,320 items, 104 types): Actual box collection from leftovers after a farm on sci. Note that there are a few renamed items (EG netherrack items renamed to netherrack) which wont be sortable.",
+    "cites": [
+      {
+        "postCode": "TG002",
+        "section": "test-sets"
+      }
+    ]
+  },
+  {
+    "id": "o-5829fc3e3960c308e7e1eb7d",
+    "submissionId": "1569101907975209112",
+    "at": 1798817563277,
+    "category": "PU",
+    "text": "Items are not sorted at exactly hopper speed; 8 game ticks of extra delay were added between cycles to account for more types of filters.",
+    "cites": [
+      {
+        "postCode": "PU007",
+        "section": "considerations"
+      }
+    ]
+  },
+  {
+    "id": "o-e05689e88fd1ad19b0709f2a",
+    "submissionId": "1568964406119768074",
+    "at": 1798817563277,
+    "category": "VIP",
+    "text": "The design has been tested with approximately 30,000 boxes.",
+    "cites": [
+      {
+        "postCode": "VIP012",
+        "section": "notes"
+      }
+    ]
+  },
+  {
+    "id": "o-4d4e881a054c9a9162feb76c",
+    "submissionId": "1463264911986524232",
+    "at": 1798817563277,
+    "category": "SP",
+    "text": "Tested with random input and varying number of ingredients for ~100k potions in all directions. Includes a schem and world download file with the interface wired to the brewer as an example.",
+    "cites": [
+      {
+        "postCode": "SP007",
+        "section": "notes"
+      }
+    ]
+  },
+  {
+    "id": "o-eeb8c373916c250dd9e561ae",
+    "submissionId": "1510575942492356658",
+    "at": 1798817563277,
+    "category": "MIS",
+    "text": "This storage has been used and tested in survival as well as in creative running thru the HC itemset",
+    "cites": [
+      {
+        "postCode": "MIS015",
+        "section": "description"
+      }
+    ]
+  },
+  {
+    "id": "o-36a64f79029a1223c054a0ba",
+    "submissionId": "1509700669098164444",
+    "at": 1798817563277,
+    "category": "SSU",
+    "text": "Dust may be less lag-friendly than observers, but none of the dust is constantly clocked here, it only activates per box, so there wasn't a noticeable difference in my testing.",
+    "cites": [
+      {
+        "postCode": "SSU002",
+        "section": "considerations"
+      }
+    ]
+  },
+  {
+    "id": "o-d78af9011e5eb5a1644f1698",
+    "submissionId": "1456438812652736584",
+    "at": 1798817563277,
+    "category": "TD",
+    "text": "Testing: All 4 directions, boxes emptied at 1/2/3/4 gt apart",
+    "cites": [
+      {
+        "postCode": "TD006",
+        "section": "notes"
+      }
+    ]
+  }
+]
