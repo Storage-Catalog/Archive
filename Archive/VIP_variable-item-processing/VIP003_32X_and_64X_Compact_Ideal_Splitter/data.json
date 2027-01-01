@@ -57,8 +57,7 @@
       "width": 563,
       "height": 378,
       "path": "images/32x_render.png",
-      "hash": "a71a8a2d9947644b5f50a42fed5fe0cbb5762efe58e103f29fe1863180e3d3ba",
-      "processedUrl": "https://cdn.discordapp.com/attachments/1387083566676181035/1512135110273536050/1512135001108385812-32x_render.png?ex=6a22fd10&is=6a21ab90&hm=801ece2599f99951d6a5d6ccd988c6becedc90fdebd975bb83668dc204febca6&"
+      "hash": "a71a8a2d9947644b5f50a42fed5fe0cbb5762efe58e103f29fe1863180e3d3ba"
     },
     {
       "id": "1512135001725079682",
@@ -80,8 +79,7 @@
       "width": 815,
       "height": 439,
       "path": "images/64x_render.png",
-      "hash": "54a546289c34a1de34734263caa0b0a1b56dfffd5f36a60518d5f7c7926ababd",
-      "processedUrl": "https://cdn.discordapp.com/attachments/1387083566676181035/1512135109967483110/1512135001725079682-64x_render.png?ex=6a22fd10&is=6a21ab90&hm=deb3df588bc8ba4236a569be03e135ad4a9aed307a7f2e846b3eb9e5c02c42bc&"
+      "hash": "54a546289c34a1de34734263caa0b0a1b56dfffd5f36a60518d5f7c7926ababd"
     },
     {
       "id": "1387083568605429821",
@@ -99,8 +97,7 @@
       },
       "timestamp": 1750776893000,
       "path": "images/ideal3-2.png",
-      "hash": "1a7ee48cedaf1e30977a661ab4b4af20efed75abc99b8d19c89c5c5f35822615",
-      "processedUrl": "https://cdn.discordapp.com/attachments/1387083566676181035/1512135109669818398/1387083568605429821-ideal3-2.png?ex=6a22fd10&is=6a21ab90&hm=f773ab10d5b5afe126b5b6c0619ea4eeb424c5560de57ffb5b462d06c13968f1&"
+      "hash": "1a7ee48cedaf1e30977a661ab4b4af20efed75abc99b8d19c89c5c5f35822615"
     }
   ],
   "attachments": [
@@ -317,6 +314,15 @@
     },
     {
       "type": "dictionaryTerm",
+      "term": "WDL",
+      "id": "1588597934591582350",
+      "url": "https://discord.com/channels/1375556143186837695/1588597934591582350/1588597935837282458",
+      "matches": [
+        "WDL"
+      ]
+    },
+    {
+      "type": "dictionaryTerm",
       "term": "Loader",
       "id": "1454753686558605373",
       "url": "https://discord.com/channels/1375556143186837695/1454753686558605373/1454753686948675720",
@@ -364,8 +370,7 @@
     ],
     "threadURL": "https://discord.com/channels/1375556143186837695/1388318356377043076",
     "attachmentMessageId": "1388179342869401601",
-    "uploadMessageId": "1512138228969508978",
-    "thumbnailURL": "https://cdn.discordapp.com/attachments/1388318356377043076/1388318357589332059/ideal3-2.png?ex=69b2b47a&is=69b162fa&hm=6030ff8fdedfc35eb952b5582ab96d302b11073f1d7ab19d7d7f4fa80327b4d2&"
+    "uploadMessageId": "1512138228969508978"
   },
   "archivedAt": 1766292406993,
   "updatedAt": 1780592245684,

@@ -224,6 +224,15 @@
     },
     {
       "type": "dictionaryTerm",
+      "term": "WDL",
+      "id": "1588597934591582350",
+      "url": "https://discord.com/channels/1375556143186837695/1588597934591582350/1588597935837282458",
+      "matches": [
+        "WDL"
+      ]
+    },
+    {
+      "type": "dictionaryTerm",
       "term": "Schematic",
       "id": "1454811558009110704",
       "url": "https://discord.com/channels/1375556143186837695/1454811558009110704/1454811560626356487",
@@ -249,11 +258,11 @@
     "forumId": "1375566804910604349",
     "continuingMessageIds": [
       "1466456805835280395",
-      "1466456806699302923"
+      "1466456806699302923",
+      "1588606343336698019"
     ],
     "threadURL": "https://discord.com/channels/1375556143186837695/1466456802182037658",
-    "uploadMessageId": "1479505662672113725",
-    "thumbnailURL": "https://cdn.discordapp.com/attachments/1466456802182037658/1466456802412462161/area_render_101_.png?ex=69b2dd53&is=69b18bd3&hm=d11a4d66995acfca6d997016ab378121710940402878532a8a93e8bb64380033&"
+    "uploadMessageId": "1479505662672113725"
   },
   "archivedAt": 1769700936490,
   "updatedAt": 1772812036662,

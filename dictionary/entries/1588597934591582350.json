@@ -10,5 +10,12 @@
   "statusMessageID": "1588597935837282458",
   "updatedAt": 1798821673954,
   "references": [],
-  "referencedBy": []
+  "referencedBy": [
+    "AC002",
+    "LS004",
+    "MIS002",
+    "MIS005",
+    "MIS011",
+    "VIP003"
+  ]
 }

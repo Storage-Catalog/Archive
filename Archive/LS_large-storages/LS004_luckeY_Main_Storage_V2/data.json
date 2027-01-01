@@ -332,6 +332,15 @@
       ]
     },
     {
+      "type": "dictionaryTerm",
+      "term": "WDL",
+      "id": "1588597934591582350",
+      "url": "https://discord.com/channels/1375556143186837695/1588597934591582350/1588597935837282458",
+      "matches": [
+        "WDL"
+      ]
+    },
+    {
       "type": "discordLink",
       "url": "https://discord.com/channels/748542142347083868/1074320036958846986/1075193549101993985",
       "server": "748542142347083868",
@@ -474,8 +483,7 @@
       "1475457933897629917"
     ],
     "threadURL": "https://discord.com/channels/1375556143186837695/1458851285771227331",
-    "uploadMessageId": "1470296907661181124",
-    "thumbnailURL": "https://cdn.discordapp.com/attachments/1458851285771227331/1458851286408630517/luckeY_MS_v2.png?ex=69b2e1a2&is=69b19022&hm=387a6e67ba7844f8312050148902a84c2b08fb1f0da729ce597302ab73ea2fbd&"
+    "uploadMessageId": "1470296907661181124"
   },
   "archivedAt": 1767887631869,
   "updatedAt": 1770616494078,

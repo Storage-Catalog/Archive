@@ -208,6 +208,15 @@
     },
     {
       "type": "dictionaryTerm",
+      "term": "WDL",
+      "id": "1588597934591582350",
+      "url": "https://discord.com/channels/1375556143186837695/1588597934591582350/1588597935837282458",
+      "matches": [
+        "WDL"
+      ]
+    },
+    {
+      "type": "dictionaryTerm",
       "term": "Togglestate",
       "id": "1454754804252282910",
       "url": "https://discord.com/channels/1375556143186837695/1454754804252282910/1454754804881428533",
@@ -227,8 +236,7 @@
     ],
     "threadURL": "https://discord.com/channels/1375556143186837695/1388318446168572105",
     "attachmentMessageId": "1388179454467113160",
-    "uploadMessageId": "1388179446728495194",
-    "thumbnailURL": "https://cdn.discordapp.com/attachments/1388318446168572105/1388318446672150610/box_material_loader_x3.png?ex=69b2b48f&is=69b1630f&hm=90617388c7c6992c162e64c34f0a55de38cb5782b163402fd0b7e364bdf39a2a&"
+    "uploadMessageId": "1388179446728495194"
   },
   "archivedAt": 1751161647069,
   "updatedAt": 1780808314858,
