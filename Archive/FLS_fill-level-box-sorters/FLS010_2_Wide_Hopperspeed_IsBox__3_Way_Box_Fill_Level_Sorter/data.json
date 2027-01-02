@@ -45,47 +45,70 @@
   ],
   "images": [
     {
-      "id": "1573764248100671638",
-      "name": "area_render_62_.png",
-      "url": "https://cdn.discordapp.com/attachments/1572608149121277952/1573764248100671638/area_render_62_.png?ex=6b0331ab&is=6b01e02b&hm=0d340ea3682b3115b33be512c4da300fe1e888fc1fc552e6df9f5ba6f839d556&",
-      "timestamp": 1795285034742,
+      "id": "1586204594160148631",
+      "name": "area_render_73_.png",
+      "url": "https://cdn.discordapp.com/attachments/1572608149121277952/1586204594160148631/area_render_73_.png?ex=6b390565&is=6b37b3e5&hm=d03bda375a15344efd75314bed6e44cbe6def2fdb9a11ba780d5219ee55e8bc5&",
+      "size": 17055,
+      "timestamp": 1798251045966,
       "author": {
-        "type": "discord-external",
+        "type": "discord-in-guild",
         "id": "1340403224431296522",
         "username": "gufen.java",
+        "displayName": "Gufen",
         "iconURL": "https://cdn.discordapp.com/avatars/1340403224431296522/0702fe022ad96fa245fad41e34ab56fc.webp"
       },
-      "source": "DirectUpload",
+      "source": "MessageAttachment",
       "description": "",
       "contentType": "image/png",
       "canDownload": true,
-      "width": 656,
-      "height": 844,
-      "size": 74680,
-      "path": "images/area_render_62_.png",
-      "hash": "08671abaebe14b770cd1661df7507efbf639d38e1fca278b121aeb5da39ef710",
-      "processedUrl": "https://cdn.discordapp.com/attachments/1572608149121277952/1573764255897878608/1573764248100671638-area_render_62_.png?ex=6b0331ad&is=6b01e02d&hm=16f12f53d48af5bc64081d80eaf7b3749b940a15f9f89277bde65c07dea62672&"
+      "width": 262,
+      "height": 328,
+      "path": "images/area_render_73_.png",
+      "hash": "17ba1373f84135b81f9fe233df6c9bc1ac75fe9b230effe036347b69d87fd4cd"
+    },
+    {
+      "id": "1586204594734760049",
+      "name": "area_render_72_.png",
+      "url": "https://cdn.discordapp.com/attachments/1572608149121277952/1586204594734760049/area_render_72_.png?ex=6b390565&is=6b37b3e5&hm=d1d12a44fc5b58ffe7132dcc9232cb3c0c277256d996f6cd4234f9c2f05e2c10&",
+      "size": 14431,
+      "timestamp": 1798251045966,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "1340403224431296522",
+        "username": "gufen.java",
+        "displayName": "Gufen",
+        "iconURL": "https://cdn.discordapp.com/avatars/1340403224431296522/0702fe022ad96fa245fad41e34ab56fc.webp"
+      },
+      "source": "MessageAttachment",
+      "description": "",
+      "contentType": "image/png",
+      "canDownload": true,
+      "width": 254,
+      "height": 318,
+      "path": "images/area_render_72_.png",
+      "hash": "6668f7d1f70b985784569c8fa3c090017e22d86420ef4ab72058d80dd51a44ac"
     }
   ],
   "attachments": [
     {
-      "id": "1573764665446498345",
-      "name": "FLS010_2x5x6byGufen_ichika.litematic",
-      "url": "https://cdn.discordapp.com/attachments/1572608149121277952/1573764665446498345/2x5x6byGufen_ichika.litematic?ex=6b03320f&is=6b01e08f&hm=a6f10dd6b2abd0d3b55f091a9de72aee1032e2ae983f87683f9231a7036bc1a8&",
-      "timestamp": 1795285134525,
+      "id": "1586204595561168967",
+      "name": "FLS010_2564byGufen_ichika_Astra.litematic",
+      "url": "https://cdn.discordapp.com/attachments/1572608149121277952/1586204595561168967/2564byGufen_ichika_Astra.litematic?ex=6b390565&is=6b37b3e5&hm=a0d3828cc0ad258960255c6c6c431972b567d8083eef2d41507d6c0d1fcd7ef0&",
+      "size": 1004,
+      "timestamp": 1798251045966,
       "author": {
-        "type": "discord-external",
+        "type": "discord-in-guild",
         "id": "1340403224431296522",
         "username": "gufen.java",
+        "displayName": "Gufen",
         "iconURL": "https://cdn.discordapp.com/avatars/1340403224431296522/0702fe022ad96fa245fad41e34ab56fc.webp"
       },
-      "source": "DirectUpload",
+      "source": "MessageAttachment",
       "description": "",
       "contentType": "unknown",
       "canDownload": true,
-      "hash": "21b328b8cf93f9dbece0c25c9ef432b3ac361dd98735710e92bf4f2ab5bf5dc4",
-      "path": "attachments/FLS010_2x5x6byGufen_ichika.litematic",
-      "size": 1029,
+      "hash": "3f6f96598915bd2c52ec52a251b5031585ddbbeba300fddd542ad1e9618652d5",
+      "path": "attachments/FLS010_2564byGufen_ichika_Astra.litematic",
       "litematic": {
         "size": "5x6x2",
         "version": "1.21"
@@ -96,10 +119,11 @@
     "description": "A smaller device that separates loose items and boxes, and sorts the boxes into 3 groups: empty, partially filled, and full boxes. Useful for processing items from inputs to storage systems.",
     "features": [
       "Hopperspeed",
-      "Tiny footprint, only 2 wide"
-    ],
-    "considerations": [
-      "Buffers 3 empty boxes in empty box output"
+      "Tiny footprint, only 2 wide",
+      "No empty box buffer",
+      "No priming required",
+      "All 4 dropper outputs fit in a 2x5x6 space",
+      "Slimeless"
     ]
   },
   "styles": {},
@@ -122,9 +146,9 @@
       "1578742014097236059"
     ],
     "threadURL": "https://discord.com/channels/1375556143186837695/1578741999660437526",
-    "uploadMessageId": "1578741996376559797"
+    "uploadMessageId": "1588770528632512592"
   },
   "archivedAt": 1796471821482,
-  "updatedAt": 1796471821482,
+  "updatedAt": 1798862810998,
   "num_comments": 0
 }

@@ -1,5 +1,5 @@
 # 2 Wide Hopperspeed IsBox + 3 Way Box Fill Level Sorter
-<img alt="area_render_62_.png" src="images/area_render_62_.png?raw=1" height="300px">
+<img alt="area_render_73_.png" src="images/area_render_73_.png?raw=1" height="300px">
 
 **Authors:** *Gufen, ichika*
 
@@ -13,8 +13,13 @@ A smaller device that separates loose items and boxes, and sorts the boxes into 
 ## Features
 - Hopperspeed
 - Tiny footprint, only 2 wide
-## Considerations
-- Buffers 3 empty boxes in empty box output
+- No empty box buffer
+- No priming required
+- All 4 dropper outputs fit in a 2x5x6 space
+- Slimeless
+
+## Other Images
+<img src="images/area_render_72_.png?raw=1" height="300px">
 
 ## Resources
-- [FLS010_2x5x6byGufen_ichika.litematic](attachments/FLS010_2x5x6byGufen_ichika.litematic): MC 1.21, Size 5x6x2 blocks
+- [FLS010_2564byGufen_ichika_Astra.litematic](attachments/FLS010_2564byGufen_ichika_Astra.litematic): MC 1.21, Size 5x6x2 blocks
